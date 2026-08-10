@@ -1,0 +1,4 @@
+interface:
+  display_name: "深蓝 TRAE 远程办公"
+  short_description: "自动安装配置并验证 TRAE Agent 远程任务与安全回传"
+  default_prompt: "安装并验证深蓝 TRAE 远程办公接入"

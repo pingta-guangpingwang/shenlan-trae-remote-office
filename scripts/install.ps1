@@ -1,4 +1,4 @@
-param([string]$ProjectRoot=(Get-Location).Path,[string]$RuntimeLabel="TRAE · $env:COMPUTERNAME",[string]$RuntimeExecutable='')
+﻿param([string]$ProjectRoot=(Get-Location).Path,[string]$RuntimeLabel="TRAE · $env:COMPUTERNAME",[string]$RuntimeExecutable='')
 $ErrorActionPreference='Stop'
 if([string]::IsNullOrWhiteSpace($env:SHENLAN_AGENT_INTERACTION_KEY)){throw '缺少当前进程的 SHENLAN_AGENT_INTERACTION_KEY。'}
 if([int]((node --version).TrimStart('v').Split('.')[0])-lt 20){throw '需要 Node.js 20 或更高版本。'}
